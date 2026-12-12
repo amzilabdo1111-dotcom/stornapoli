@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0288d1">
+<meta name="description" content="نابولي ستور - هواتف جديدة ومستعملة وإكسسوارات أصلية بأسعار تنافسية في المغرب">
+<title>NAPOLI STORE | نابولي ستور - متجر الهواتف في المغرب</title>
+
+<!-- الخطوط -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+
+<!-- Font Awesome (مهم للأيقونات) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar-overlay" id="sidebarOverlay" onclick="toggleSidebar(false)"></div>
+
+<aside class="sidebar" id="sidebar" aria-hidden="true">
+    <div class="sidebar-header">
+        <h3>NAPOLI <span>STORE</span></h3>
+        <button class="close-btn" onclick="toggleSidebar(false)" aria-label="إغلاق">&times;</button>
+    </div>
+    <ul class="sidebar-links">
+        <li><a href="#home" onclick="toggleSidebar(false)">الرئيسية</a></li>
+        <li><a href="#brands" onclick="toggleSidebar(false)">الماركات</a></li>
+        <li><a href="#new" onclick="toggleSidebar(false)">هواتف جديدة</a></li>
+        <li><a href="#used" onclick="toggleSidebar(false)">هواتف مستعملة</a></li>
+        <li><a href="#accessories" onclick="toggleSidebar(false)">الإكسسوارات</a></li>
+        <li><a href="#about" onclick="toggleSidebar(false)">من نحن</a></li>
+        <li><a href="#location" onclick="toggleSidebar(false)">موقعنا</a></li>
+        <li><a href="#reviews" onclick="toggleSidebar(false)">آراء الزبائن</a></li>
+        <li><a href="https://instagram.com/napolistore" target="_blank" rel="noopener" class="side-insta"><i class="fab fa-instagram"></i> إنستغرام</a></li>
+        <li><a href="#order" class="side-order" onclick="toggleSidebar(false)">اطلب الآن</a></li>
+    </ul>
+</aside>
+
+<header>
+<div class="container header-content">
+<div class="logo">
+    <h1>NAPOLI <span>STORE</span></h1>
+    <p class="tagline">مع نابولي ستور الجديد موجود، والثمن محدود، والضمان ممدود»</p>
+</div>
+<nav class="desktop-nav">
+<ul>
+<li><a href="#home">الرئيسية</a></li>
+<li><a href="#brands">الماركات</a></li>
+<li><a href="#new">جديد</a></li>
+<li><a href="#used">مستعمل</a></li>
+<li><a href="#accessories">إكسسوارات</a></li>
+<li><a href="#about">من نحن</a></li>
+<li><a href="#location">موقعنا</a></li>
+<li><a href="#reviews">آراء الزبائن</a></li>
+<li><a href="https://instagram.com/napolistore" target="_blank" rel="noopener" class="nav-insta"><i class="fab fa-instagram"></i> إنستغرام</a></li>
+<li><a href="#order" class="btn-order">اطلب الآن</a></li>
+</ul>
+</nav>
+<button type="button" class="menu-toggle" onclick="toggleSidebar()" aria-label="فتح القائمة">
+    <i class="fas fa-bars"></i>
+</button>
+</div>
+</header>
+
+<section id="home" class="hero">
+<div class="container">
+<h2>NAPOLI STORE</h2>
+<p style="max-width:780px;margin:0 auto 12px;font-size:1.15rem;line-height:1.8;">في نابولي ستور نوفر لك كل ما تحتاجه بأفضل الأسعار
+ سلعة أصلية ومضمونة مع أقوى العروض، وتوصيل سريع وموثوق لجميع المدن المغربية.</p>
+<p style="font-size:.95rem;opacity:.9;"> هنا الجديد موجود، والثمن محدود، والضمان ممدود، والمعقول مشهود</p>
+<p class="delivery-info">جديد • مستعمل • إكسسوارات أصلية</p>
+<br>
+<a href="#order" class="btn">اطلب هاتفك الآن</a>
+</div>
+</section>
+
+<section id="brands" class="brands">
+<div class="container">
+<h2 class="section-title">العلامات التجارية المتوفرة</h2>
+<div class="brands-grid">
+<div class="brand">Samsung</div><div class="brand">Apple</div><div class="brand">Xiaomi</div>
+<div class="brand">Oppo</div><div class="brand">Realme</div><div class="brand">Infinix</div>
+<div class="brand">Tecno</div><div class="brand">Huawei</div><div class="brand">Honor</div>
+<div class="brand">Vivo</div><div class="brand">Nokia</div><div class="brand">OnePlus</div>
+</div>
+</div>
+</section>
+
+<section id="new" class="products">
+<div class="container"><h2 class="section-title">هواتف جديدة</h2><div class="products-grid" id="new-products"></div></div>
+</section>
+
+<section id="used" class="products bg-light">
+<div class="container"><h2 class="section-title">هواتف مستعملة</h2><div class="products-grid" id="used-products"></div></div>
+</section>
+
+<section id="accessories" class="products">
+<div class="container"><h2 class="section-title">الإكسسوارات</h2><div class="products-grid" id="accessories-products"></div></div>
+</section>
+
+<section id="about" class="about">
+<div class="container">
+<h2 class="section-title">من نحن</h2>
+<div class="about-content">
+<p><strong>في نابولي ستور (NAPOLI STORE)</strong>، مع نابولي ستور ديما الجديد موجود، والثمن محدود، والضمان مضمون.</p>
+<p>نوفر لك هواتف جديدة ومستعملة بحالة ممتازة مع إكسسوارات أصلية، وتوصيل سريع لجميع المدن المغربية.. هدفنا دائماً إرضاؤكم.</p>
+</div>
+</div>
+</section>
+
+<section id="location" class="location bg-light">
+<div class="container">
+<h2 class="section-title">موقعنا</h2>
+<div class="location-content">
+<div class="info">
+<p><i class="fas fa-map-marker-alt"></i> المغرب - حي ليساسفة، عمالة حي الحسني، الدار البيضاء</p>
+<p><i class="fas fa-phone"></i> <span dir="ltr">+212 694-854083</span></p>
+<p><i class="fas fa-envelope"></i> contact@napolistore.ma</p>
+<p><i class="fas fa-clock"></i> من السبت إلى الخميس: 10:00 - 20:00</p>
+<p><i class="fas fa-clock"></i> الجمعة: 16:00 - 22:00</p>
+</div>
+<div class="map-placeholder"><p>https://maps.app.goo.gl/He8Egi4819i1LhEY6</p></div>
+</div>
+</div>
+</section>
+
+<section id="reviews" class="reviews">
+<div class="container">
+<h2 class="section-title">آراء زبائننا</h2>
+<div class="reviews-grid">
+<div class="review-card"><div class="stars">★★★★★</div><p>"خدمة ممتازة وهاتف أصلي 100%. التوصيل كان سريع جدًا."</p><h4>- يوسف من الدار البيضاء</h4></div>
+<div class="review-card"><div class="stars">★★★★★</div><p>"اشتريت هاتف مستعمل بحالة كالجديد. أنصح الجميع بالتعامل معهم."</p><h4>- فاطمة من مراكش</h4></div>
+<div class="review-card"><div class="stars">★★★★☆</div><p>"أسعار جيدة وخدمة عملاء محترمة. سأشتري منهم مرة أخرى."</p><h4>- أمين من الرباط</h4></div>
+<div class="review-card"><div class="stars">★★★★★</div><p>"ثقة وضمان حقيقي، التوصيل كان في الوقت المحدد لطنجة."</p><h4>- سارة من طنجة</h4></div>
+</div>
+</div>
+</section>
+
+<section id="instagram" class="instagram-banner">
+<div class="container">
+<i class="fab fa-instagram insta-icon"></i>
+<h2>تابعنا على إنستغرام</h2>
+<p>لمتابعة أي جديد، العروض الحصرية، وأحدث الهواتف الواصلة للمتجر يومياً</p>
+<a href="https://www.instagram.com/napoli_storeofficiel/" target="_blank" rel="noopener" class="btn btn-insta"><i class="fab fa-instagram"></i> متابعة الصفحة (@napolistore)</a>
+</div>
+</section>
+
+<section id="order" class="order">
+<div class="container">
+<h2 class="section-title">اطلب الآن</h2>
+<p class="order-note">🚚 توصيل لجميع المدن • هدفنا إرضاؤكم | تسبق 100 درهم بعد تأكيد الطلب عبر واتساب</p>
+<form id="orderForm" class="order-form" novalidate>
+<div class="form-group"><label for="oName">الاسم الكامل *</label><input type="text" id="oName" name="name" required placeholder="أدخل اسمك الكامل"></div>
+<div class="form-group"><label for="oPhone">رقم الهاتف *</label><input type="tel" id="oPhone" name="phone" required placeholder="06XXXXXXXX" inputmode="tel"></div>
+<div class="form-group"><label for="oCity">المدينة *</label><input type="text" id="oCity" name="city" required placeholder="مثال: الدار البيضاء"></div>
+<div class="form-group"><label for="orderType">نوع المنتج *</label>
+<select id="orderType" name="type" required>
+<option value="">اختر النوع</option>
+<option value="جديد">هاتف جديد</option>
+<option value="مستعمل">هاتف مستعمل</option>
+<option value="إكسسوار">إكسسوار</option>
+</select>
+</div>
+<div class="form-group"><label for="orderBrand">العلامة التجارية *</label>
+<select id="orderBrand" name="brand" required>
+<option value="">اختر العلامة</option>
+<option value="Samsung">Samsung</option><option value="Apple">Apple</option><option value="Xiaomi">Xiaomi</option>
+<option value="Oppo">Oppo</option><option value="Realme">Realme</option><option value="Infinix">Infinix</option>
+<option value="Tecno">Tecno</option><option value="Huawei">Huawei</option><option value="Honor">Honor</option>
+<option value="Vivo">Vivo</option><option value="Nokia">Nokia</option><option value="OnePlus">OnePlus</option>
+<option value="أخرى">أخرى</option>
+</select>
+</div>
+<div class="form-group"><label for="orderModel">الموديل المطلوب *</label><input type="text" id="orderModel" name="model" required placeholder="مثال: Galaxy S24 أو iPhone 15"></div>
+<div class="form-group full"><label for="oNotes">ملاحظات إضافية</label><textarea id="oNotes" name="notes" rows="3" placeholder="أي تفاصيل أخرى (اللون، السعة...)"></textarea></div>
+<button type="submit" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> إرسال الطلب عبر واتساب</button>
+</form>
+</div>
+</section>
+
+<a href="https://wa.me/212694854083" target="_blank" rel="noopener" class="floating-whatsapp" aria-label="تواصل معنا عبر واتساب">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<footer>
+<div class="container">
+<div class="footer-content">
+<div><h3>NAPOLI STORE</h3><p>مع نابولي ستور ديما الجديد موجود، والثمن محدود، والضمان مضمون.</p></div>
+<div><h4>معلومات التوصيل</h4><p>🚚 توصيل لجميع المدن • هدفنا إرضاؤكم</p><p>💰 تسبق 100 درهم بعد تأكيد الطلب</p></div>
+<div><h4>تواصل معنا</h4><p>📞 <span dir="ltr">+212 694-854083</span></p><p>📧 contact@napolistore.ma</p></div>
+<div><h4>تابعنا</h4><p><a href="https://www.instagram.com/napoli_storeofficiel/" target="_blank" rel="noopener" class="footer-insta-link"><i class="fab fa-instagram"></i> إنستغرام</a></p></div>
+</div>
+<div class="copyright">© 2026 NAPOLI STORE - جميع الحقوق محفوظة</div>
+</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
