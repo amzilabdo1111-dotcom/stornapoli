@@ -19,7 +19,7 @@ const products = {
     ],
     accessories: [
         { name: "سماعات Bluetooth",   brand: "أخرى", price: "149 د.م", image: "images/bluetooth.jpg" },
-        { name: "شاحن سريع 65W",      brand: "أخرى", price: "99 د.م",  image: "images/charger-65w.jpg" },
+        { name: "شاحن سريع 65W",      brand: "أخرى", price: "150 د.م",  image: "images/charger-65w.jpg" },
         { name: "حافظة حماية",         brand: "أخرى", price: "49 د.م",  image: "images/case.jpg" },
         { name: "باور بانك 20000mAh", brand: "أخرى", price: "179 د.م", image: "images/powerbank.jpg" },
         { name: "ساعة ذكية",           brand: "أخرى", price: "299 د.م", image: "images/smartwatch.jpg" }
