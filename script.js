@@ -3,7 +3,7 @@
    ========================================================= */
 const products = {
     new: [
-        { name: "Samsung Galaxy S24", brand: "Samsung", price: "8990 د.م", image: "images/galaxy-s24.jpg" },
+        { name: "Samsung Galaxy S24", brand: "Samsung", price: "10999 د.م", image: "images/galaxy-s24.jpg" },
         { name: "iPhone 15",          brand: "Apple",   price: "10990 د.م", image: "images/iphone-15.jpg" },
         { name: "Xiaomi 14",          brand: "Xiaomi",  price: "7490 د.م",  image: "images/xiaomi-14.jpg" },
         { name: "Oppo Reno 12",       brand: "Oppo",    price: "5290 د.م",  image: "images/oppo-reno12.jpg" },
